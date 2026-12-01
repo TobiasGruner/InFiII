@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>DAX-Anlagespiel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1 id="titel">DAX-Anlagespiel</h1>
+    <p id="stand" class="stand" aria-live="polite">Lade Daten …</p>
+  </div>
+  <label class="picker">
+    <span>Mein Portfolio</span>
+    <select id="own" aria-label="Mein Portfolio wählen"><option value="">– Portfolio wählen –</option></select>
+  </label>
+</header>
+<div id="banner" class="banner" hidden role="status"></div>
+<nav class="tabs" role="tablist" aria-label="Ansichten" id="tabs"></nav>
+<main id="main">
+  <noscript>Diese Seite benötigt JavaScript.</noscript>
+</main>
+<script src="vendor/plotly-basic.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
